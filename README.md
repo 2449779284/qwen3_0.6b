@@ -1,3 +1,7 @@
+---
+license: apache-2.0
+library_name: transformers
+---
 # Qwen3-0.6B
 
 ## Qwen3 Highlights
