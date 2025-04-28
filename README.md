@@ -95,7 +95,6 @@ For deployment, you can use `sglang>=0.4.6.post1` or `vllm>=0.8.4` or  to create
 
 For local use, applications such as llama.cpp, Ollama, LMStudio, and MLX-LM have also supported Qwen3.
 
-
 ## Switching Between Thinking and Non-Thinking Mode
 
 > [!TIP]
@@ -119,6 +118,7 @@ In this mode, the model will generate think content wrapped in a `<think>...</th
 
 > [!NOTE]
 > For thinking mode, use `Temperature=0.6`, `TopP=0.95`, `TopK=20`, and `MinP=0` (the default setting in `generation_config.json`). **DO NOT use greedy decoding**, as it can lead to performance degradation and endless repetitions. For more detailed guidance, please refer to the [Best Practices](#best-practices) section.
+
 
 ### `enable_thinking=False`
 
