@@ -96,8 +96,9 @@ For deployment, you can use `vllm>=0.8.5` or `sglang>=0.4.5.post2` to create an 
 ## Switching Between Thinking and Non-Thinking Mode
 
 > [!TIP]
+> [!TIP]
 > The `enable_thinking` switch is also available in APIs created by vLLM and SGLang. 
-> Please refer to [our documentation](https://qwen.readthedocs.io/) for more details.
+> Please refer to our documentation for [vLLM](https://qwen.readthedocs.io/en/latest/deployment/vllm.html#thinking-non-thinking-modes) and [SGLang](https://qwen.readthedocs.io/en/latest/deployment/sglang.html#thinking-non-thinking-modes) users.
 
 ### `enable_thinking=True`
 
