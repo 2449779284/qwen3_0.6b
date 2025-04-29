@@ -5,6 +5,13 @@ license_link: https://huggingface.co/Qwen/Qwen3-0.6B/blob/main/LICENSE
 pipeline_tag: text-generation
 base_model:
 - Qwen/Qwen3-0.6B-Base
+tags:
+- exllamav2
+- quantized
+- '4.25'
+- '5.0'
+- '6.5'
+- '8.0'
 ---
 
 # Qwen3-0.6B
